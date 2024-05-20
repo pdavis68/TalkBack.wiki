@@ -36,7 +36,7 @@ public interface ILLM
 ```
 
 
-From here you can chat either blocking or streaming. Context is optional. If you don't include a context object, then there will be no recollection from one completion to the next. Simply create one with CreateNewContext() and pass that same context to every call to either StreamCompletionAsync() or CompleteAsync(), and it will maintain the conversation history and automatically include it in calls.
+From here you can chat either blocking or streaming. Context is optional. If you don't include a context object, then there will be no recollection from one completion to the next. Each chat message will exist in isolation. To use context, simply create one with `ILLMProvider.CreateNewContext()` and pass that same context to every call to either `StreamCompletionAsync()` or `CompleteAsync()`, and it will maintain the conversation history and automatically include it in calls.
 
 The non-streaming version is as simple as this:
 
