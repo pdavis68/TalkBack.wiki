@@ -74,6 +74,10 @@ public class MyClass : ICompletionReceiver
       _conversationContext = provider.CreateNewContext();
    }
 
+...
+   await llm.StreamCompletionAsync(this, prompt, _conversationContext);
+...
+
    public async Task ReceiveCompletionPartAsync(IModelResponse response, bool final)
     {
         if (!final) // final contains a copy of the entire response that was streamed.
