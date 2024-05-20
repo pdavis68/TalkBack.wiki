@@ -71,8 +71,7 @@ public class MyClass : ICompletionReceiver
 
    public async Task ReceiveCompletionPartAsync(IModelResponse response, bool final)
     {
-        Done = final;
-        if (!final)
+        if (!final) // final contains a copy of the entire response that was streamed.
         {
             Console.Write(response.Response);
         }
