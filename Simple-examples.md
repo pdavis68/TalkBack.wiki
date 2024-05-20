@@ -75,7 +75,7 @@ public class MyClass : ICompletionReceiver
    }
 
 ...
-   await llm.StreamCompletionAsync(this, prompt, _conversationContext);
+   await _llm.StreamCompletionAsync(this, prompt, _conversationContext);
 ...
 
    public async Task ReceiveCompletionPartAsync(IModelResponse response, bool final)
