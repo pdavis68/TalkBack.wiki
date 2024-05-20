@@ -40,9 +40,9 @@ From here you can chat either blocking or streaming. Context is optional. If you
 
 The non-streaming version is as simple as this:
 
-```chsarp
+```csharp
 var result = await _llm.CompleteAsync("Hello assistant.", _conversationContext);
-string responseText = result.Response; // Get the chat result
+string responseText = result.Response;
 ```
 
 
