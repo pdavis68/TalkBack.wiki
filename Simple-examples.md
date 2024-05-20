@@ -45,7 +45,8 @@ One reason you'd explicitly create on is to set the `System Message` for the con
 The non-streaming version is as simple as this:
 
 ```csharp
-var result = await _llm.CompleteAsync("Hello assistant.", _conversationContext);
+_conversationContext.SystemMessage = "You are an expert C# programmer!";
+var result = await _llm.CompleteAsync("Please write a command-line C# program to retrieve the current weather for Paris, France, from OpenWeather.", _conversationContext);
 string responseText = result.Response;
 ```
 
