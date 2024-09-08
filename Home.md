@@ -11,5 +11,4 @@ The following items are currently on my to-do list. I'm open to suggestions.
 
 - More extensive error handling
 - Unit tests
-- Add support for images and any other media supported by LLMs
-- Ability to edit conversation history.
+
