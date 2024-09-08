@@ -4,7 +4,7 @@ Here's some simple examples to show how to use TalkBack easily in your app.
 
 [Simple Examples](https://github.com/pdavis68/TalkBack/wiki/Simple-examples)
 
-## Release History:
+## NuGet Release History:
 
 1.0.0 - Initial release
 
