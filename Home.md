@@ -12,10 +12,13 @@ Here's some simple examples to show how to use TalkBack easily in your app.
 
 1.0.2 - Fixed a bug that caused OpenAI to fail in non-streaming mode.
 
+1.0.3 - Added some basic happy path unit tests for CompleteAsync() Fixed a bug in the OllamaProvider. Extended nuget packages to net 7.0 and 6.0
+
 ## To Do list
 
 The following items are currently on my to-do list. I'm open to suggestions.
 
 - More extensive error handling
-- Unit tests
+- More unit tests (Streaming, initing providers, and edge cases).
+
 
